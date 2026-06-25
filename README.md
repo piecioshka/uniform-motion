@@ -40,7 +40,4 @@ new UniformMotion(/* HTMLElement, options */);
 
 ## License
 
-[The MIT License][0]
-
-[0]: http://piecioshka.mit-license.org
-
+[The MIT License](http://piecioshka.mit-license.org) @ 2026
